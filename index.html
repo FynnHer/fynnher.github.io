@@ -1,208 +1,272 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="flat">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fynn-Lasse Herrmann</title>
-<meta name="description" content="Fynn-Lasse Herrmann — 19, the Palatinate, Germany. Computer science student at DHBW Karlsruhe with SAP, bare-metal kernel hobbyist, and drone operator and developer for the DLRG in civil protection.">
-<meta name="author" content="Fynn-Lasse Herrmann">
-<meta name="color-scheme" content="light dark">
+<meta name="description" content="Computer science student at SAP and DHBW Karlsruhe. I fly drones for the DLRG, build software for rescue teams, and wrote an operating system over Christmas. It runs on this page.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Fynn-Lasse Herrmann">
-<meta property="og:description" content="Fynn-Lasse Herrmann — 19, the Palatinate, Germany. Computer science student at DHBW Karlsruhe with SAP, bare-metal kernel hobbyist, and drone operator and developer for the DLRG in civil protection.">
+<meta property="og:description" content="A chapel put together from 486 drone photos, software for rescue teams, and an operating system I wrote. It runs on the page, with snake.">
 <meta property="og:url" content="https://fynn-lasse.de/">
+<meta property="og:image" content="https://fynn-lasse.de/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://fynn-lasse.de/">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23d93f14'/><text y='72' x='50' text-anchor='middle' font-family='Arial Black,sans-serif' font-size='58' fill='%23fff8f2'>F</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="assets/css/style.css">
-<script src="assets/js/main.js" defer></script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/FiraSans-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/FiraSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.className = ''</script>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" type="module"></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="nav">
-  <div class="nav__inner">
-    <a class="nav__logo" href="index.html">FLH</a>
-    <div class="nav__right">
-      <nav aria-label="Primary">
-        <ul class="nav__links" id="nav-links">
-          <li><a class="nav__link" href="index.html" aria-current="page">Index</a></li>
-          <li><a class="nav__link" href="projects.html">Work</a></li>
-          <li><a class="nav__link" href="about.html">About</a></li>
-          <li><a class="nav__link" href="blog/index.html">Notes</a></li>
-          <li><a class="nav__link" href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-      <div class="nav__actions">
-        <button class="theme" data-theme-toggle type="button">Dark</button>
-        <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
-      </div>
-    </div>
-  </div>
-</header>
-<main id="main">
-<section class="hero">
-  <div class="wrap">
-    <div class="hero__meta">
-      <span class="mono">Fynn-Lasse Herrmann &mdash; 19</span>
-      <span class="mono">The Palatinate, Germany</span>
-    </div>
-    <h1 class="hero__title">
-      <span class="hero__line"><span>I build</span></span>
-      <span class="rot" data-rot>
-        <span class="vh">kernels, drone tools, rescue maps, and schedulers.</span>
-        <span class="rot__mask" aria-hidden="true"><span class="rot__sizer">&nbsp;</span><span class="rot__word">kernels.</span></span>
-        <span class="rot__bar" aria-hidden="true"></span>
-      </span>
-    </h1>
-    <div class="hero__grid">
-      <div>
-        <p class="lede">Bare-metal kernels in C and Rust, written to find out what a machine does when nothing is helping it.</p>
-        <p class="lede" style="margin-top:1rem;color:var(--ink-soft)">And drones. I fly and write software for the DLRG, the German water rescue association and part of the country&rsquo;s civil protection system &mdash; where somebody is actually waiting for the answer.</p>
-        <div class="btn-row">
-          <a class="btn btn--loud" href="projects.html">See the work</a>
-          <a class="btn" href="https://github.com/FynnHer" target="_blank" rel="noopener">GitHub</a>
-        </div>
-      </div>
-      <aside class="hero__side">
-        <dl>
-          <dt>Studying</dt><dd>B.Sc. Computer Science, dual, at DHBW&nbsp;Karlsruhe</dd>
-          <dt>Partner</dt><dd>SAP&nbsp;SE, Walldorf</dd>
-          <dt>Writing</dt><dd>C, Rust, Python, Dart, JavaScript</dd>
-          <dt>Flying</dt><dd>Drones for the DLRG, in civil protection</dd>
-          <dt>Poking at</dt><dd>Schedulers, virtio, isochrones</dd>
-        </dl>
-      </aside>
-    </div>
-  </div>
-</section>
+<a class="skip" href="#kernel">Skip the scenes</a>
 
-<div class="ticker" aria-hidden="true">
-  <div class="ticker__track"><span>Bare-metal AArch64</span><span>✦</span><span>Rust</span><span>✦</span><span>Page tables</span><span>✦</span><span>Drones</span><span>✦</span><span>Photogrammetry</span><span>✦</span><span>DLRG</span><span>✦</span><span>Civil protection</span><span>✦</span><span>Leaflet &amp; Three.js</span><span>✦</span><span>Isochrones</span><span>✦</span><span>C</span><span>✦</span><span>Interrupt handlers</span><span>✦</span></div>
+<nav class="menu" aria-label="Main">
+  <a href="#top" class="name">Fynn-Lasse Herrmann</a>
+  <a href="#drones">Drones</a> <a href="#kernel">Kernel</a> <a href="#software">Software</a> <a href="#about">About</a> <a href="#work">Projects</a> <a href="#contact">Contact</a>
+</nav>
+
+<main>
+<div class="sheet" id="top">
+  <div class="view"><canvas id="scene" aria-hidden="true"></canvas></div>
+
+  <section class="hero">
+    <h1><span>Fynn-Lasse</span> <span>Herrmann</span></h1>
+    <p class="intro">I study computer science with SAP and fly drones for the lifeguards in Landau. I write software for rescue teams, and one Christmas I wrote an operating system.</p>
+  </section>
+
+  <section class="scan" id="drones">
+    <div class="stick"><div class="say">
+      <h2>One chapel, 486 photos, 17 minutes</h2>
+      <p>I fly with the drone section of the DLRG in Landau, the lifeguards. We help to look for missing people, and we make maps and 3D models of places before others have to go there.</p>
+      <p>This is the chapel on the Kleine Kalmit at sunset, on 28 December 2025. Every orange dot is a place where the drone really took a picture, in the right order. A part of the chapel appears once the drone has seen enough of it.</p>
+    </div></div>
+  </section>
+
+  <section class="lake" id="lake">
+    <div class="stick"><div class="say">
+      <h2>And from above, a map</h2>
+      <p>For a flat map the drone goes up and down in lanes instead. The Lingenfelder See took 1,095 photos and 45 minutes in May 2026. OpenDroneMap works out where each one belongs and joins them into one picture, 913 metres wide.</p>
+      <p>One pixel is ten centimetres of lake. To look at results like this I built <a href="https://github.com/FynnHer/mapping_viewer">a viewer</a> that measures distances, areas and heights in the browser.</p>
+    </div></div>
+  </section>
 </div>
 
-<section class="bay">
+<section class="kernel" id="kernel">
   <div class="wrap">
-    <div class="head reveal">
-      <h2>Selected work</h2>
-      <span class="mono">Three of ten &mdash; the rest live on the work page</span>
+    <div class="machine">
+      <div class="screen">
+        <canvas id="screen" width="2048" height="1536" tabindex="0" role="application" aria-label="Craybond OS running on an emulated ARM computer. Typing goes to its shell, Escape and then Tab leaves. The text it prints is also under Serial port."></canvas>
+        <button id="power" type="button">Boot Craybond</button>
+      </div>
+      <div class="beside">
+        <h2>I wrote an operating system over Christmas</h2>
+        <p>Craybond is a kernel for 64-bit ARM processors, in C and assembly. There is a small ARM computer inside this page. Switch it on and the kernel starts on it. Not a recording.</p>
+        <p>Every window is its own process. A timer interrupts them hundreds of times a second so that all of them get a turn. Start one that never sleeps and watch the others keep going.</p>
+        <p id="wait">It is switched off. Boot it, or press one of these.</p>
+        <div class="keys" id="keys">
+          <button type="button" data-type="snake">snake</button>
+          <button type="button" data-type="primes">primes</button>
+          <button type="button" data-type="kill 4">kill 4</button>
+          <button type="button" data-type="donut">donut</button>
+          <button type="button" data-type="help">help</button>
+          <button type="button" data-type="panic">panic</button>
+          <span class="arrows"><button type="button" data-key="ArrowLeft" aria-label="Left">&lt;</button><button type="button" data-key="ArrowUp" aria-label="Up">^</button><button type="button" data-key="ArrowDown" aria-label="Down">v</button><button type="button" data-key="ArrowRight" aria-label="Right">&gt;</button><button type="button" data-key="q">q</button></span>
+        </div>
+        <dl class="stats">
+          <div><dt>Instructions</dt><dd id="count">0</dd></div>
+          <div><dt>Speed</dt><dd id="speed">off</dd></div>
+          <div><dt>Inside</dt><dd id="fn">_start</dd></div>
+        </dl>
+      </div>
+    <details class="serial"><summary>What it says over the serial port</summary><pre id="uart" tabindex="0"></pre></details>
     </div>
-    <div class="cards">
-      <a class="card reveal" data-tags="systems" href="https://github.com/FynnHer/craybond-os" target="_blank" rel="noopener">
-        <div class="card__top">
-          <span class="card__num">01 &middot; 2026</span>
-          <span class="lang lang--c">C</span>
-        </div>
-        <div class="card__body">
-          <h3 class="card__title">Craybond OS</h3>
-          <p class="card__text">A bare-metal AArch64 kernel that boots on QEMU’s virt machine. Assembly-level CPU bring-up and exception handling, an MMU with real page tables, the GIC interrupt controller, PCI enumeration and Device Tree parsing — then a scheduler with context switching and syscalls on top. It draws to a screen too, via a RAM framebuffer or virtio-gpu.</p>
-        </div>
-        <div class="card__foot">
-          <span class="tag">craybond-os</span>
-          <span class="tag">View on GitHub &rarr;</span>
-        </div>
-      </a>
-      <a class="card reveal" data-tags="web drones dlrg" href="https://github.com/FynnHer/mapping_viewer" target="_blank" rel="noopener">
-        <div class="card__top">
-          <span class="card__num">04 &middot; 2025</span>
-          <span class="lang lang--js">JavaScript</span>
-        </div>
-        <div class="card__body">
-          <h3 class="card__title">Mapping &amp; 3D Viewer</h3>
-          <p class="card__text">The other half of the drone work: a browser viewer for what comes back from a flight. Leaflet handles orthophotos, elevation models and GeoJSON with per-layer opacity; Three.js handles the reconstructed mesh, with distance, area and height measurement, clipping planes, and switchable perspective or orthographic cameras. Built so an operations lead can measure something on a laptop without installing GIS software.</p>
-        </div>
-        <div class="card__foot">
-          <span class="tag">mapping_viewer</span>
-          <span class="tag">View on GitHub &rarr;</span>
-        </div>
-      </a>
-      <a class="card reveal" data-tags="web dlrg drones" href="https://github.com/FynnHer/dlrg_landau_services" target="_blank" rel="noopener">
-        <div class="card__top">
-          <span class="card__num">05 &middot; 2026</span>
-          <span class="lang lang--web">HTML / JS</span>
-        </div>
-        <div class="card__body">
-          <h3 class="card__title">Travel Radius Map</h3>
-          <p class="card__text">A search-planning map for DLRG operations. Drop a point, pick a movement mode, speed and a time budget, and it draws how far a missing person could plausibly have got. Real isochrones come from the OpenRouteService API, with a plain radius as fallback when the API has nothing useful to say. Circles persist between visits, POIs list out, and search areas export to KML for the crews and the drone flight plan.</p>
-        </div>
-        <div class="card__foot">
-          <span class="tag">View on GitHub &rarr;</span>
-        </div>
-      </a>
-    </div>
-    <div class="btn-row">
-      <a class="btn" href="projects.html">All projects</a>
+
+    <div class="log">
+      <h3>How it got there: 87 commits, 14 December 2025 to 9 January 2026</h3>
+      <ol id="picks">
+        <li><time>12-14 18:55</time><span>initial commit - hello world!</span></li>
+        <li><time>12-15 18:00</time><span>GPU init working</span></li>
+        <li><time>12-24 17:38</time><span>Added on-screen console functionality (WIP)</span></li>
+        <li><time>12-25 01:45</time><span>fixed minor errors</span></li>
+        <li><time>12-26 15:44</time><span>Removed fake kernel panic</span></li>
+        <li><time>12-27 01:01</time><span>Added dtb to get stats about the ram</span></li>
+        <li><time>01-01 19:03</time><span>Switching between two test processes</span></li>
+        <li><time>01-05 13:27</time><span>Syscall works, macro still broken, process switching while in betweeen variables broken</span></li>
+        <li><time>01-05 15:24</time><span>Fake loading screen, creates temp alloc overflow and halts the system</span></li>
+        <li><time>01-05 21:09</time><span>Added kernel panic screen with panic info and color to string print</span></li>
+      </ol>
+      <details><summary>All of them</summary><ol id="all"></ol></details>
+      <p>The windows, the shell and snake are a demo build on top, made a year later for this page. Two weeks before the first commit I had tried the same thing in Rust. <a href="https://github.com/FynnHer/capeos">CapeOS</a> took four days, runs on x86 and got as far as memory allocation and async tasks.</p>
     </div>
   </div>
 </section>
 
-<section class="bay bay--tint">
+<section class="software" id="software">
+  <article class="omni film">
+    <header>
+      <div>
+        <h2>OmniFlight</h2>
+        <p class="big">One live map for everyone on a drone operation.</p>
+        <p>The pilot flies, and everybody else sees the same picture in a browser: where the drones are, what they see, and who searches which area. It works with DJI drones.</p>
+        <p>We build it as a team. I was deeply involved in the planning and the architecture: how everything a drone knows gets to the people who need it, and who is allowed to see what.</p>
+        <p><a href="https://omniflight.de">omniflight.de</a></p>
+      </div>
+      <img src="assets/apps/drone.webp" width="1121" height="352" alt="">
+    </header>
+    <ol class="lanes">
+      <li style="--c: var(--yellow)"><h3>Where it is</h3><p>Position, height and battery arrive as MQTT messages and go on to every open map through a WebSocket.</p><label><input type="checkbox" role="switch" checked> <span>On</span></label></li>
+      <li style="--c: var(--green)" class="back"><h3>What you draw</h3><p>This lane runs the other way. A marker or a search area on the map shows up on the pilot’s remote control.</p><label><input type="checkbox" role="switch" checked> <span>On</span></label></li>
+      <li style="--c: var(--blue)"><h3>What it sees</h3><p>Live video has its own server and WebRTC, so it never gets in the way of the positions.</p><label><input type="checkbox" role="switch" checked> <span>On</span></label></li>
+      <li style="--c: var(--pink)"><h3>What it photographed</h3><p>Every photo uploads itself, with the place where it was taken, and becomes a pin on the map.</p><label><input type="checkbox" role="switch" checked> <span>On</span></label></li>
+    </ol>
+    <div class="map">
+      <video data-src="omni-map" muted loop playsinline preload="none" aria-label="OmniFlight: two drones fly search lanes over an aerial picture of a lake. Their tracks grow, photos appear as pins, and altitude, speed and battery change on the right."></video>
+      <noscript><img src="assets/apps/omni-map.webp" width="2560" height="1440" alt="OmniFlight: two drones over an aerial picture of a lake."></noscript>
+    </div>
+    <p class="order"><span aria-live="polite">Touch the map to set a marker for the pilot.</span> <button type="button" class="mark">Set one for me</button></p>
+    <div class="ends">
+      <figure><video data-src="omni-live" muted loop playsinline preload="none" aria-label="The live picture of a drone over the shore of the lake, with battery, altitude, speed and heading at the bottom."></video><noscript><img src="assets/apps/omni-live.webp" width="2240" height="1260" alt="The live picture of a drone over the shore of the lake."></noscript><figcaption>The live picture. For somebody without an account, a link with a password and an end date is enough.</figcaption></figure>
+      <figure><picture><source srcset="assets/apps/omni-media-s.webp" media="(max-width: 860px)"><img src="assets/apps/omni-media.webp" width="2560" height="1600" loading="lazy" alt="The photo gallery: 24 aerial photos of the lake, with height, position and camera settings of the selected one."></picture><figcaption>The gallery, which I built, along with its pins on the map.</figcaption></figure>
+    </div>
+    <p class="small">This is the real program with an invented operation. The switches and your marker are made for this page. You may recognise the lake. Satellite pictures around it: Esri, Maxar, Earthstar Geographics. <button type="button" class="pause">Pause</button></p>
+  </article>
+
+  <article class="deck">
+    <header>
+      <div>
+        <h2>HelferDeck</h2>
+        <p class="big">Who is coming on Saturday?</p>
+      </div>
+      <div>
+        <p>Volunteer groups plan their events in spreadsheets and group chats, and find the gap in the first-aid shift on the day itself. HelferDeck shows every shift, who has signed up, and what is still missing.</p>
+        <p>I write this one alone: 56,000 lines of TypeScript, 71 test files, and a rights model for groups that belong to groups.</p>
+        <p><a href="https://app.helferdeck.de">app.helferdeck.de</a></p>
+      </div>
+    </header>
+    <div class="plan">
+      <p class="state" aria-live="polite">Every circle is a person, every bar is a shift.</p>
+      <div class="day"></div>
+      <button type="button" class="ask" hidden></button>
+    </div>
+    <div class="pair film">
+      <figure><video data-src="deck" muted loop playsinline preload="none" aria-label="HelferDeck on a computer: the staffing of a lake festival. An application comes in, the organiser accepts it, and a yellow square turns green."></video><noscript><img src="assets/apps/deck.webp" width="2880" height="1800" alt="HelferDeck on a computer: the staffing of a lake festival."></noscript><figcaption>Whoever plans the festival sees every shift as a square. Yellow means somebody is missing.</figcaption></figure>
+      <figure><video data-src="deck-phone" data-same muted loop playsinline preload="none" aria-label="HelferDeck on a phone at the same time: a volunteer applies for a first-aid shift and gets the place."></video><noscript><img src="assets/apps/deck-phone.webp" width="1170" height="2532" alt="HelferDeck on a phone."></noscript><figcaption>A volunteer at the same moment applies for that shift, gets the place, and the square turns green.</figcaption></figure>
+      <p class="small">The real program. The festival and its people are invented. <button type="button" class="pause">Pause</button></p>
+    </div>
+  </article>
+
+  <article class="club">
+    <div class="walk">
+      <canvas tabindex="0" role="application" aria-label="Map of Landau and the villages around it. The streets somebody can have reached on foot are coloured. Arrow keys move the place where they were last seen."></canvas>
+      <div class="words">
+        <h2>For my own club</h2>
+        <p class="big">How far could they have got?</p>
+        <p>That is the first question when somebody is missing, so I built a map that answers it. This is the idea, on the real streets. Move the pin, or give them more time.</p>
+        <label>Last seen <output class="ago">40 minutes ago</output><input type="range" min="5" max="75" value="40"></label>
+        <dl><div><dt>as the crow flies</dt><dd class="far">3.0 km</dd></div><div><dt>of streets and paths to search</dt><dd class="sum">…</dd></div></dl>
+      </div>
+      <p class="credit">Map data: <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></p>
+    </div>
+    <div class="tools">
+      <div class="shots"><img src="assets/apps/radius.webp" width="2560" height="1600" loading="lazy" alt="The real map: rings after 15, 30 and 46 minutes around a point in Landau, as the crow flies and along the paths, with a table of distances and areas."><img src="assets/apps/radius-s.webp" width="1170" height="2340" loading="lazy" alt="The same map on a phone."></div>
+      <div>
+        <h3>The real one asks more</h3>
+        <p>How old they are, how well they walk, whether it is a town or a forest, and what the weather is like. From that it works out a walking speed, and shows how far away people were found in similar cases.</p>
+        <p>Then it lists the water, the shelters and the bus stops nearby, says when somebody can have been there at the earliest, and hands everything to the map programs the units already use.</p>
+        <p><a href="https://fynn-lasse.de/dlrg_landau_services/">Open the map</a> <a href="https://github.com/FynnHer/dlrg_landau_services">Read the code</a></p>
+      </div>
+    </div>
+    <div class="tools pocket">
+      <div>
+        <h3>The club in a pocket</h3>
+        <p>Our members have an app, in Flutter: news, courses, and their member card. It also knows our stock. Every first-aid box has a QR code. Scan it, and you see what should be inside, what is running low, and what is about to expire.</p>
+        <p><a href="https://github.com/FynnHer/dlrg_vereinsapp_ausschnitte">Parts of its code</a></p>
+        <p class="small">I redrew card and box here. The member does not exist, and the code leads back to this page.</p>
+      </div>
+      <div class="card-app"><span>DLRG Mitgliedsausweis</span><strong>Mia Muster</strong><small>Nr. 0000 0042</small><em>Gültig bis: 31.12.2027</em><svg role="img" aria-label="QR code with the address of this page" viewBox="0 0 29 29" class="segno"><path fill="#fff" d="M0 0h29v29h-29z"/><path class="qrline" stroke="#000" d="M2 2.5h7m1 0h3m2 0h4m1 0h7m-25 1h1m5 0h1m6 0h1m2 0h1m1 0h1m5 0h1m-25 1h1m1 0h3m1 0h1m3 0h2m2 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m1 0h2m1 0h3m1 0h1m2 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h3m1 0h1m1 0h3m1 0h1m-25 1h1m5 0h1m1 0h5m3 0h1m1 0h1m5 0h1m-25 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-17 1h3m1 0h1m3 0h1m-17 1h1m3 0h1m1 0h4m6 0h6m2 0h1m-24 1h2m1 0h1m2 0h2m1 0h1m2 0h5m2 0h2m1 0h1m-24 1h1m1 0h1m1 0h1m1 0h1m7 0h2m1 0h2m1 0h3m-23 1h1m2 0h1m4 0h3m1 0h1m2 0h2m2 0h1m2 0h2m-24 1h2m3 0h2m4 0h2m4 0h3m1 0h4m-25 1h2m1 0h1m4 0h3m2 0h4m3 0h1m2 0h1m-22 1h5m7 0h3m1 0h5m-20 1h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h2m1 0h4m1 0h2m-24 1h3m3 0h2m2 0h2m2 0h9m-15 1h3m1 0h1m1 0h1m1 0h1m3 0h1m-21 1h7m1 0h1m2 0h4m1 0h1m1 0h1m1 0h1m-21 1h1m5 0h1m2 0h1m1 0h1m2 0h1m1 0h1m3 0h5m-25 1h1m1 0h3m1 0h1m1 0h2m2 0h3m1 0h9m-25 1h1m1 0h3m1 0h1m2 0h2m2 0h3m1 0h3m2 0h3m-25 1h1m1 0h3m1 0h1m2 0h2m6 0h2m2 0h1m1 0h1m-24 1h1m5 0h1m3 0h1m1 0h1m2 0h1m2 0h6m-24 1h7m1 0h7m7 0h3"/></svg></div>
+      <details class="box"><summary><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M3.6 1h2.8v2.6H9v2.8H6.4V9H3.6V6.4H1V3.6h2.6z"/></svg><b>First-aid box</b><span>Scan it</span></summary>
+        <ul><li>Bandages<b>12</b></li><li>Rescue blankets<b>4</b></li><li>Gloves, size M<b>30</b></li><li class="low">Plasters <em>running low</em><b>3</b></li><li class="old">Saline solution <em>expires in 9 days</em><b>2</b></li></ul></details>
+    </div>
+  </article>
+</section>
+
+<section class="about" id="about">
   <div class="wrap">
-    <div class="head reveal">
-      <h2>What I actually do</h2>
-      <span class="mono">Short version</span>
+    <h2>What I do</h2>
+    <ul class="doing">
+      <li><h3>At SAP and university</h3><p>I am in a dual programme: computer science at DHBW Karlsruhe, and between the theory phases I work at SAP in Walldorf. My subjects are AI agents, knowledge graphs, and how to test whether an agent is any good.</p></li>
+      <li><h3>With the drones</h3><p>I am deputy head of the drone section of the DLRG in Landau. We search for missing people, make maps and 3D models, and train for both. All of us are volunteers. <a href="#drones">The chapel and the lake</a></p></li>
+      <li><h3>Software for rescue teams</h3><p>When the club needs a tool that does not exist, I write it: a live map for drone operations, shift planning, an app for our members, a map of how far somebody can have walked. <a href="#software">The software</a></p></li>
+      <li><h3>Because I want to know</h3><p>An operating system, to find out what is underneath. Also a picture book typesetter, a bot that tries to play games, and whatever I am curious about next. <a href="#kernel">The kernel</a> <a href="#work">All projects</a></p></li>
+    </ul>
+    <h3>What I work with</h3>
+    <p class="hint" aria-live="polite">Circles are projects, words are what is in them.</p>
+    <div class="graph">
+      <div><button type="button" aria-pressed="false" data-id="omni" data-c="--wax" data-say="OmniFlight: one live map for a whole drone operation.">OmniFlight</button><button type="button" aria-pressed="false" data-id="deck" data-c="--yellow" data-say="HelferDeck: shift planning for people who help.">HelferDeck</button><button type="button" aria-pressed="false" data-id="app" data-c="--blue" data-say="DLRG app: member card, courses and an inventory for our club.">DLRG app</button><button type="button" aria-pressed="false" data-id="fly" data-c="--green" data-say="Drone flights: searching, mapping, and 3D models like the chapel.">Drone flights</button><button type="button" aria-pressed="false" data-id="os" data-c="--pink" data-say="Craybond: my own operating system, from the first instruction on.">Craybond</button><button type="button" aria-pressed="false" data-id="uni" data-c="--ink" data-say="University and work: agents, what they know, and how to test them." class="light">University and work</button><button type="button" aria-pressed="false" data-id="radius" data-c="--wax" data-say="Travel radius map: how far a missing person can have got.">Radius map</button><button type="button" aria-pressed="false" data-id="viewer" data-c="--green" data-say="Mapping viewer: orthophotos and 3D models in the browser, with a tape measure.">Mapping viewer</button><button type="button" aria-pressed="false" data-id="mcp" data-c="--blue" data-say="local-ai-mcp: Claude Code hands the boring reading to a model on my own laptop.">local-ai-mcp</button><button type="button" aria-pressed="false" data-id="net" data-c="--yellow" data-say="A neural network after a book, every layer by hand and without a framework. My start with AI, in 2023.">Neural net by hand</button><button type="button" aria-pressed="false" data-id="bot" data-c="--pink" data-say="Subway Surfers bot: learns to play from 2,146 pictures of me playing.">Subway Surfers bot</button><button type="button" aria-pressed="false" data-id="colour" data-c="--green" data-say="Colour finder: marks every colour in a camera picture that does not belong there.">Colour finder</button><button type="button" aria-pressed="false" data-id="book" data-c="--wax" data-say="Rotkäppchen: a picture book, typeset by our own program.">Rotkäppchen</button><button type="button" aria-pressed="false" data-id="escape" data-c="--blue" data-say="Escape room: the pages with the puzzles, and a console for whoever runs it.">Escape room</button><button type="button" aria-pressed="false" data-id="cape" data-c="--yellow" data-say="CapeOS: my first kernel. It took four days and got as far as async tasks.">CapeOS</button><button type="button" aria-pressed="false" data-id="c" data-c="--pink" data-say="Projects in C: snake, a particle simulation, a sorting visualiser and a file compressor.">Projects in C</button><button type="button" aria-pressed="false" data-id="go" data-c="--wax" data-say="To-do in Go: a list with a command line and a small server, to learn the language.">To-do in Go</button><button type="button" aria-pressed="false" data-id="school" data-c="--green" data-say="At school: Battleship against the others in class, Prolog, and a talk on objects.">At school</button></div>
+      <ul><li data-in="deck omni">TypeScript</li><li data-in="omni mcp net bot colour book school">Python</li><li data-in="app">Dart</li><li data-in="os c">C</li><li data-in="radius viewer escape">JavaScript</li><li data-in="cape escape">Rust</li><li data-in="go">Go</li><li data-in="escape">PHP</li><li data-in="school">Prolog</li><li data-in="os">ARM64 assembly</li><li data-in="uni mcp">AI agents</li><li data-in="uni">Tool calling</li><li data-in="mcp">MCP</li><li data-in="mcp">Ollama</li><li data-in="uni">RAG</li><li data-in="uni">Embeddings</li><li data-in="uni">Knowledge graphs</li><li data-in="uni">RDF and SPARQL</li><li data-in="uni">Testing agents</li><li data-in="bot">PyTorch</li><li data-in="bot colour">OpenCV</li><li data-in="net">NumPy</li><li data-in="net">Backpropagation</li><li data-in="deck">React</li><li data-in="deck">Next.js</li><li data-in="deck">NestJS</li><li data-in="omni">Vue</li><li data-in="omni">FastAPI</li><li data-in="app">Flutter</li><li data-in="app">Firebase</li><li data-in="deck omni">PostgreSQL</li><li data-in="deck">Prisma</li><li data-in="omni">SQLAlchemy</li><li data-in="deck">Redis</li><li data-in="omni">MQTT</li><li data-in="omni">WebRTC</li><li data-in="deck omni">Docker</li><li data-in="os cape">Memory management</li><li data-in="os">Scheduling</li><li data-in="os cape">Interrupts</li><li data-in="os">System calls</li><li data-in="fly">Flight planning</li><li data-in="fly viewer">Photogrammetry</li><li data-in="fly">Thermal cameras</li><li data-in="fly">OpenDroneMap</li><li data-in="omni">MapLibre</li><li data-in="radius viewer">Leaflet</li><li data-in="viewer">Three.js</li><li data-in="radius">Isochrones</li><li data-in="book">ReportLab</li><li data-in="escape">Ratatui</li><li data-in="c">raylib</li><li data-in="c">Compression</li><li data-in="go">Prometheus</li><li data-in="go">Command line</li><li data-in="school">Tkinter</li><li data-in="deck">Playwright</li><li data-in="deck omni">GitHub Actions</li></ul>
     </div>
-    <div class="slab reveal">
-      <p class="slab__label">01 &mdash; Low level</p>
-      <div class="slab__body">
-        <h3>Getting to the bottom of the stack</h3>
-        <p>I like the layer where nothing is done for you: no allocator until you write one, no scheduler until you write one, no output until you talk to a UART. Kernel work is slow and unglamorous and it is the only kind of programming that has ever properly held my attention.</p>
-      </div>
+    <h3>So far</h3>
+    <ol class="years">
+      <li><strong>2016</strong><b>Otto-Hahn-Gymnasium Landau</b>Until 2026. Abitur with a grade of 1.0.</li>
+      <li><strong>2025</strong><b>Deputy head of the drone section, DLRG Landau</b>The DLRG is the largest lifeguard association in Germany.</li>
+      <li><strong>2026</strong><b>STAR student at SAP</b>Computer science at DHBW Karlsruhe, practice at SAP in Walldorf.</li>
+      <li><strong>C2</strong><b>English, next to German</b>Cambridge Advanced, 203 of 210 points.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <h2>All projects</h2>
+    <div class="shelf">
+      <figure><img src="assets/apps/book.webp" srcset="assets/apps/book-s.webp 800w, assets/apps/book.webp 1500w" sizes="(max-width: 860px) 100vw, 60vw" width="1500" height="1064" loading="lazy" alt="An open picture book: Little Red Riding Hood, wearing a red hard hat, meets the wolf in grandmother’s bed."><figcaption>Rotkäppchen, typeset by our own program</figcaption></figure>
+      <figure><img src="assets/apps/escape.webp" width="1900" height="985" loading="lazy" alt="A green and white terminal: eight puzzles of an escape room, two clients and the server’s log."><figcaption>Escape room console</figcaption></figure>
+      <figure><img src="assets/apps/sort.webp" width="1600" height="1200" loading="lazy" alt="Hundreds of blue bars, half of them already in order."><figcaption>Sorting visualiser, after 88 steps</figcaption></figure>
     </div>
-    <div class="slab reveal">
-      <p class="slab__label">02 &mdash; Drones</p>
-      <div class="slab__body">
-        <h3>Flying, and everything after the flight</h3>
-        <p>This is where most of my volunteer time goes. Drones are useful to civil protection precisely when the ground picture is unclear, which means the imagery has to become an answer quickly. So I work both ends: flight planning and imagery handling on the way out, and a browser viewer for orthophotos, elevation models and reconstructed 3D meshes on the way back &mdash; with measuring and clipping tools, so somebody who is not me can get a number out of the data on a laptop in the field.</p>
-      </div>
-    </div>
-    <div class="slab reveal">
-      <p class="slab__label">03 &mdash; Civil protection</p>
-      <div class="slab__body">
-        <h3>Software that gets used under pressure</h3>
-        <p>The DLRG is a water rescue association and part of German civil protection, which means the software I write for it can end up in front of a volunteer during an actual deployment. That is a good discipline. A search-radius planner has to answer in seconds and be honest about how rough the answer is; nobody in a rescue is going to read a tooltip.</p>
-      </div>
+    <p class="lead">Each bar runs from the first commit to the last. Two went on for more than a year. Most took a few days.</p>
+    <ol class="tracks" id="tracks">
+      <li data-from="2026-08-21" data-to="2026-11-18"><h3>HelferDeck</h3><p>Shift planning for volunteers, written alone.</p></li>
+      <li data-from="2026-06-30" data-to="2026-11-03"><h3>OmniFlight</h3><p>The live map for drone operations, in a team.</p></li>
+      <li data-from="2026-10-10" data-to="2026-10-13"><h3><a href="https://github.com/FynnHer/local-ai-mcp">local-ai-mcp</a></h3><p>Lets Claude Code hand the boring reading to a model running on my own laptop. One Python file, no dependencies.</p></li>
+      <li data-from="2026-09-17" data-to="2026-09-18"><h3><a href="https://github.com/FynnHer/rotkaepchen">Rotkäppchen</a></h3><p>Group project. Typesets Little Red Riding Hood from Markdown into a book ready for the printer. The paper changes tint with the setting, and the build fails if a page uses a colour it shouldn’t.</p></li>
+      <li data-from="2026-09-16" data-to="2026-09-16"><h3><a href="https://github.com/FynnHer/subway_surfer_reinforcement_learning">Subway Surfers bot</a></h3><p>2,146 labelled frames of gameplay to teach a neural network to play for me. One training run scored 0% on validation for eight epochs in a row. Another got to 50%.</p></li>
+      <li data-from="2025-04-02" data-to="2026-06-05"><h3><a href="https://github.com/FynnHer/dlrg_landau_services">Travel Radius Map</a></h3><p>How far a missing person can have got on foot, by bike or by car.</p></li>
+      <li data-from="2025-09-04" data-to="2026-05-23"><h3>Colour finder</h3><p>Watches a camera picture, learns what the background looks like and marks every colour that does not belong. Not public.</p></li>
+      <li data-from="2024-10-17" data-to="2026-05-22"><h3><a href="https://github.com/FynnHer/dlrg_vereinsapp_ausschnitte">DLRG Landau app</a></h3><p>Member card, courses, and an inventory where every first-aid box has a QR code. In Flutter. The public part is a few excerpts.</p></li>
+      <li data-from="2025-08-07" data-to="2026-05-11"><h3><a href="https://github.com/FynnHer/drone">Drone maps</a></h3><p>The flights themselves, including the lake, and a glossary of German drone regulation.</p></li>
+      <li data-from="2026-01-19" data-to="2026-01-20"><h3><a href="https://github.com/FynnHer/projects_in_c">Projects in C</a></h3><p>Snake, a particle simulation, a sorting visualiser, and a file compressor whose output ends in .flh, after me.</p></li>
+      <li data-from="2025-11-25" data-to="2025-11-26"><h3><a href="https://github.com/FynnHer/escaperoom-servertui">Escape room console</a></h3><p>A terminal interface in Rust for whoever runs the room: which puzzles are online, how long the server has been up, and logs you can read.</p></li>
+      <li data-from="2025-09-08" data-to="2025-10-30"><h3><a href="https://github.com/FynnHer/OOP-Vortrag">A talk on objects</a></h3><p>Given with Linus. We explained object-oriented programming with an airport. The exercise for the fast ones was to write a scheduler.</p></li>
+      <li data-from="2025-06-30" data-to="2025-07-07"><h3><a href="https://github.com/FynnHer/mapping_viewer">Mapping viewer</a></h3><p>Orthophotos, elevation and 3D models in the browser, with a tape measure.</p></li>
+      <li data-from="2025-04-24" data-to="2025-04-25"><h3>To-do in Go</h3><p>A list with a command line, a small server and its own metrics, to learn the language. Not public.</p></li>
+      <li data-from="2025-01-16" data-to="2025-01-17"><h3><a href="https://github.com/FynnHer/battleship-client">Battleship</a></h3><p>School project. It has a normal mode and a special mode with sirens and video. The readme asks my teacher to please grade the normal one.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="game" id="search">
+  <div class="stage" aria-hidden="true"></div>
+  <div class="field" id="field" tabindex="0" role="application" aria-label="The hill at night, seen from above. Move the drone with the pointer or the arrow keys and find the person among the warm spots. Escape and then Tab leaves.">
+    <div class="say">
+      <h2>Somebody is lost on the hill</h2>
+      <p id="clue" aria-live="polite">It is night now, and the drone looks for warmth instead of light. Steer it with your mouse, a finger or the arrow keys. A person glows, but so do the deer.</p>
+      <p class="small" id="how">In real life the area is bigger, and we are a few more people.</p>
+      <button type="button" id="again" hidden>Hide somebody else</button>
     </div>
   </div>
 </section>
 
-<section class="bay">
+<section class="contact" id="contact">
   <div class="wrap">
-    <div class="callout callout--loud reveal">
-      <h2>Say hello</h2>
-      <p style="margin-top:1rem">I read everything that arrives. Issues and pull requests on any of my repositories are the surest way to reach me.</p>
-      <div class="btn-row">
-        <a class="btn" href="https://github.com/FynnHer" target="_blank" rel="noopener">github.com/FynnHer</a>
-        <a class="btn" href="contact.html">Other ways</a>
-      </div>
-    </div>
+    <h2>Write to me</h2>
+    <p class="reach"><a href="https://www.linkedin.com/in/fynn-lasse-herrmann-229a1436b">LinkedIn</a> <a href="https://github.com/FynnHer">GitHub</a></p>
+    <p>LinkedIn is best for a message. If it is about one of the projects, open an issue on GitHub and I will see it. I would especially like to hear from you if you also write kernels nobody asked for, or fly drones for a rescue service.</p>
+    <p class="colophon">The pixel font is the one from the kernel. No cookies, no tracking. <a href="https://github.com/FynnHer/fynnher.github.io">Source</a>.</p>
   </div>
 </section>
 </main>
-<footer class="foot">
-  <div class="wrap">
-    <div class="foot__grid">
-      <div>
-        <p class="mono">Fynn-Lasse Herrmann</p>
-        <p style="max-width:32ch">Kernels, drones and the maps in between. Built by hand, hosted on GitHub&nbsp;Pages.</p>
-      </div>
-      <nav class="foot__nav" aria-label="Footer">
-          <a href="index.html">Index</a>
-          <a href="projects.html">Work</a>
-          <a href="about.html">About</a>
-          <a href="blog/index.html">Notes</a>
-          <a href="contact.html">Contact</a>
-      </nav>
-      <div class="foot__social">
-        <a href="https://github.com/FynnHer" rel="me noopener" target="_blank" aria-label="GitHub profile"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.79-.26.79-.58v-2.23c-3.34.73-4.03-1.42-4.03-1.42-.55-1.38-1.34-1.75-1.34-1.75-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.19.7.8.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></a>
-      </div>
-    </div>
-    <div class="foot__bottom">
-      <p class="mono">&copy; <span data-year>2026</span> Fynn-Lasse Herrmann</p>
-      <p class="mono">The Palatinate, Germany</p>
-    </div>
-  </div>
-</footer>
 </body>
 </html>
